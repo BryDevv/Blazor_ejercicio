@@ -5,7 +5,9 @@ namespace Blazor_ejercicio.Models
     public class Cliente
     {
         [Required(ErrorMessage = "El NIT es obligatorio")]
-        [StringLength(20, ErrorMessage = "El NIT no puede exceder los 20 caracteres")]
+        [StringLength(13, ErrorMessage = "El nit debe tener 13 caracteres")]
+        public string CustomerName { get; set; }
+        [StringLength(13, ErrorMessage = "El NIT no puede exceder los 13 caracteres")]
         public string Nit { get; set; } = string.Empty;
 
         [Required(ErrorMessage = "El nombre es obligatorio")]
